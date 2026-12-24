@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 400" fill="none" stroke="#f2f4f5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<path d="M30 190H590" stroke="#4b525a" stroke-width="1.5" stroke-dasharray="14 6 3 6"/>
+<g fill="#16181b">
+<rect x="70" y="120" width="22" height="140" rx="10"/>
+<rect x="92" y="172" width="236" height="36"/>
+<path d="M410 181H470V199H410L404 190Z"/>
+<path d="M470 168L492 150V230L470 212Z"/>
+<circle cx="528" cy="190" r="56"/><circle cx="528" cy="190" r="42"/>
+<path d="M548 178.300L548 201.700L539.700 210H516.300L508 201.700V178.300L516.300 170H539.700Z"/>
+</g>
+<path d="M548 178.300L567 174M548 201.700L567 206M539.700 210L544 229M516.300 210L512 229M508 201.700L489 206M508 178.300L489 174M516.300 170L512 151M539.700 170L544 151" stroke-width="2"/>
+<path d="M300 181H328M300 199H328" stroke="#8d959d" stroke-width="2" stroke-dasharray="6 5"/>
+<g stroke="#8d959d" stroke-width="1.500">
+<path d="M92 216V318M328 216V318M92 306H328M101 310L92 306L101 302M319 302L328 306L319 310"/>
+<path d="M210 104V172M210 208V244M206 163L210 172L214 163M214 217L210 208L206 217"/>
+<path d="M472 254V318M584 254V318M472 306H584M481 310L472 306L481 302M575 302L584 306L575 310"/>
+<path d="M346 190H388" stroke="#f2f4f5" stroke-width="2"/><path d="M355 194L346 190L355 186" stroke="#f2f4f5" stroke-width="2"/>
+</g>
+<g fill="#c3c9ce" stroke="none" font-size="17" text-anchor="middle"><text x="210" y="336">8 mm</text><text x="210" y="92">16G / 1.2 mm</text><text x="528" y="336">4 mm</text></g>
+</svg>
